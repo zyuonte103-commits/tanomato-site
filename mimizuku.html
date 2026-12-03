@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ミミヅク｜TANOMATOのAI受託開発</title>
+<meta name="description" content="ミミヅクは、TANOMATOのAI受託開発の部門です。お話を伺ってから、その会社専用のAIの仕組みをおつくりします。相談は30分・無料。試作で確かめてから決めていただけます。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f4d'/%3E%3Cpath d='M14 14l10 9h16l10-9-2 16c0 13-7 22-16 22S16 43 16 30z' fill='%23ffffff'/%3E%3Ccircle cx='25' cy='31' r='6' fill='%232f6bff'/%3E%3Ccircle cx='39' cy='31' r='6' fill='%232f6bff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://tanomato.com/mimizuku.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TANOMATO"><meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ミミヅク｜TANOMATOのAI受託開発"><meta property="og:description" content="お話を伺ってから、その会社専用のAIの仕組みをおつくりします。相談は30分・無料。"><meta property="og:url" content="https://tanomato.com/mimizuku.html">
+<meta property="og:image" content="https://tanomato.com/assets/ogp.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TANOMATO"><meta name="twitter:card" content="summary_large_image">
+<script src="site-config.js" defer></script><script src="analytics.js" defer></script>
+<script src="contact-context.js" defer></script><script src="app.js" defer></script>
+<link rel="stylesheet" href="consent.css">
+<style>
+:root{
+  --ink:#0b1f4d;
+  --ink-2:#3d4b6b;
+  --mute:#7a86a3;
+  --blue:#2f6bff;
+  --blue-deep:#1a47d6;
+  --sky:#e9f0ff;
+  --sky-2:#f5f8ff;
+  --line:#dde5f5;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--white);color:var(--ink);
+  font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;
+  font-size:16px;line-height:1.9;letter-spacing:.02em;-webkit-text-size-adjust:100%;
+}
+a{color:inherit}
+.en{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;letter-spacing:.18em;font-weight:600}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:var(--white);padding:8px 12px;z-index:10}
+
+/* header */
+.mz-header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.mz-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mz-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mz-brand svg{width:30px;height:30px}
+.mz-brand b{font-size:17px;letter-spacing:.12em}
+.mz-brand small{display:block;font-size:10px;color:var(--mute);line-height:1.2;letter-spacing:.16em}
+.mz-nav{display:flex;align-items:center;gap:22px;font-size:13px}
+.mz-nav a{text-decoration:none;color:var(--ink-2)}
+.mz-nav a:hover{color:var(--blue)}
+.mz-nav .mz-cta{color:var(--white);background:var(--ink);padding:8px 16px;border-radius:999px}
+.mz-nav .mz-cta:hover{background:var(--blue);color:var(--white)}
+@media (max-width:720px){.mz-nav .hide-sp{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 104px;
+  background:
+    radial-gradient(700px 420px at 88% 10%,rgba(47,107,255,.16),transparent 65%),
+    radial-gradient(600px 380px at 0% 100%,rgba(47,107,255,.08),transparent 70%),
+    var(--white)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.55;
+  -webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 30%,#000 0%,transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;color:var(--blue)}
+.kicker::before{content:"";width:28px;height:1px;background:var(--blue)}
+.hero h1{margin:18px 0 22px;font-size:clamp(32px,5.4vw,58px);line-height:1.32;letter-spacing:.04em;font-weight:700}
+.hero h1 .grad{background:linear-gradient(90deg,var(--blue-deep),var(--blue) 60%,#5aa0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{max-width:34em;color:var(--ink-2);margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn-main{background:var(--blue);color:var(--white);box-shadow:0 10px 30px -10px rgba(47,107,255,.7)}
+.btn-main:hover{background:var(--blue-deep);transform:translateY(-1px)}
+.btn-sub{border:1px solid var(--line);background:var(--white);color:var(--ink)}
+.btn-sub:hover{border-color:var(--blue);color:var(--blue)}
+.btn .arrow{font-family:"Segoe UI",Arial,sans-serif}
+.owl{width:100%;max-width:340px;justify-self:end}
+.division{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px;color:var(--mute)}
+.division b{color:var(--ink);font-weight:600}
+@media (max-width:860px){
+  .hero{padding:64px 0 72px}
+  .hero .wrap{grid-template-columns:1fr}
+  .owl{justify-self:start;max-width:180px;order:-1}
+}
+
+/* sections */
+section{padding:96px 0}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:24px 48px;margin-bottom:48px}
+.sec-head .en{font-size:12px;color:var(--blue);padding-top:12px}
+.sec-head h2{margin:0;font-size:clamp(24px,3.2vw,34px);line-height:1.5;letter-spacing:.04em}
+.sec-head p{margin:10px 0 0;color:var(--ink-2)}
+@media (max-width:860px){section{padding:72px 0}.sec-head{grid-template-columns:1fr;gap:8px}.sec-head .en{padding-top:0}}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px 28px 26px;transition:border-color .25s,box-shadow .25s,transform .25s}
+.card:hover{border-color:rgba(47,107,255,.5);box-shadow:0 18px 40px -24px rgba(11,31,77,.35);transform:translateY(-2px)}
+.card .tag{font-size:12px;color:var(--blue);background:var(--sky);padding:3px 12px;border-radius:999px}
+.card h3{margin:16px 0 10px;font-size:19px;line-height:1.5}
+.card ul{margin:0;padding:0;list-style:none;color:var(--ink-2);font-size:14.5px}
+.card li{position:relative;padding-left:18px;margin:6px 0}
+.card li::before{content:"";position:absolute;left:2px;top:.8em;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--blue)}
+.note{margin-top:20px;font-size:14px;color:var(--mute)}
+@media (max-width:860px){.cards{grid-template-columns:1fr}}
+
+.tint{background:linear-gradient(180deg,var(--sky-2),var(--white))}
+.made{display:grid;gap:0;border-top:1px solid var(--line)}
+.made-row{display:grid;grid-template-columns:120px 1fr 1.3fr;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--line)}
+.made-row .num{font-size:40px;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--blue);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-weight:300}
+.made-row h3{margin:0;font-size:18px;line-height:1.6}
+.made-row p{margin:0;color:var(--ink-2);font-size:15px}
+@media (max-width:860px){.made-row{grid-template-columns:1fr;gap:8px}.made-row .num{font-size:30px}}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--white)}
+.step{padding:30px 26px;border-right:1px solid var(--line);position:relative}
+.step:last-child{border-right:0}
+.step .en{font-size:11px;color:var(--mute)}
+.step h3{margin:6px 0 14px;font-size:18px}
+.step .price{font-size:26px;font-weight:700;color:var(--ink);line-height:1.3;letter-spacing:.02em}
+.step .price small{display:block;font-size:12px;font-weight:400;color:var(--mute);margin-top:4px}
+.step p{margin:14px 0 0;font-size:14px;color:var(--ink-2)}
+.step.is-key{background:linear-gradient(180deg,var(--sky),var(--white))}
+.step.is-key .price{color:var(--blue)}
+.fine{margin-top:20px;font-size:13px;color:var(--mute);max-width:52em}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.step{border-right:0;border-bottom:1px solid var(--line)}.step:last-child{border-bottom:0}}
+
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.promise div{padding:28px;border-radius:20px;background:var(--sky-2);border:1px solid var(--line)}
+.promise h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:10px}
+.promise h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--blue);transform:rotate(45deg)}
+.promise p{margin:0;font-size:14.5px;color:var(--ink-2)}
+@media (max-width:860px){.promise{grid-template-columns:1fr}}
+
+.cta{position:relative;overflow:hidden;color:var(--white);text-align:center;
+  background:radial-gradient(800px 400px at 80% 0%,rgba(90,160,255,.45),transparent 60%),linear-gradient(135deg,var(--blue-deep),var(--blue))}
+.cta h2{margin:0 0 12px;font-size:clamp(24px,3.4vw,36px);letter-spacing:.04em}
+.cta p{margin:0 0 30px;opacity:.88}
+.cta .btn-main{background:var(--white);color:var(--blue-deep);box-shadow:none}
+.cta .btn-main:hover{background:var(--sky)}
+.cta .stop{margin:36px auto 0;max-width:40em;font-size:13px;opacity:.8}
+.cta .stop a{color:var(--white)}
+
+.mz-footer{padding:40px 0 48px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.mz-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.mz-footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.mz-footer a{text-decoration:none}
+.mz-footer a:hover{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><a class="skip" href="#main">本文へ</a>
+<header class="mz-header">
+<div class="wrap">
+<a class="mz-brand" href="#top" aria-label="ミミヅク ページの先頭へ">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b1f4d"/><path d="M14 14l10 9h16l10-9-2 16c0 13-7 22-16 22S16 43 16 30z" fill="#fff"/><circle cx="25" cy="31" r="6" fill="#2f6bff"/><circle cx="39" cy="31" r="6" fill="#2f6bff"/></svg>
+<span><b>ミミヅク</b><small class="en">AI BY TANOMATO</small></span>
+</a>
+<nav class="mz-nav" aria-label="ミミヅクのページ内">
+<a class="hide-sp" href="#examples">できること</a>
+<a class="hide-sp" href="#price">進め方と料金</a>
+<a href="index.html">TANOMATO</a>
+<a class="mz-cta" href="#contact">相談する</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="hero" id="top">
+<div class="wrap">
+<div>
+<span class="kicker en">TANOMATO AI DIVISION</span>
+<h1>お話を伺ってから<br><span class="grad">その会社専用のAI</span>を<br>おつくりします</h1>
+<p class="lead">ミミヅクは、TANOMATOのAI受託開発の部門です。決まった製品はありません。毎日くり返している作業や困りごとを伺い、AIで手間を減らせるところを一緒に探して、小さく試してからおつくりします。</p>
+<div class="btns">
+<a class="btn btn-main" href="mailto:contact@tanomato.com?subject=%E3%83%9F%E3%83%9F%E3%83%85%E3%82%AF%E3%81%B8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" data-track="contact_click">相談する（30分・無料）<span class="arrow">→</span></a>
+<a class="btn btn-sub" href="#price">進め方と料金</a>
+</div>
+<div class="division"><span><b>相談</b> 30分・無料</span><span><b>試作</b> 2〜4週間</span><span><b>拠点</b> 札幌・オンライン</span></div>
+</div>
+<svg class="owl" viewBox="0 0 240 260" role="img" aria-label="ミミヅクのしるし">
+<defs><linearGradient id="mzg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5aa0ff"/><stop offset="1" stop-color="#1a47d6"/></linearGradient></defs>
+<path d="M42 30l46 38h64l46-38-8 74c0 78-36 132-70 132S50 182 50 104z" fill="#fff" stroke="url(#mzg)" stroke-width="3"/>
+<path d="M86 196c10 14 22 22 34 22s24-8 34-22M92 170c8 8 18 12 28 12s20-4 28-12" stroke="#c9d6f5" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="88" cy="112" r="32" fill="none" stroke="url(#mzg)" stroke-width="3"/>
+<circle cx="152" cy="112" r="32" fill="none" stroke="url(#mzg)" stroke-width="3"/>
+<circle cx="88" cy="112" r="12" fill="url(#mzg)"/>
+<circle cx="152" cy="112" r="12" fill="url(#mzg)"/>
+<path d="M112 142h16l-8 14z" fill="#0b1f4d"/>
+</svg>
+</div>
+</div>
+
+<section id="examples">
+<div class="wrap">
+<div class="sec-head">
+<span class="en">EXAMPLES</span>
+<div><h2>たとえば、こんな形をおつくりできます</h2><p>どれも一例です。実際に何をつくるかは、お話を伺ってから決めます。</p></div>
+</div>
+<div class="cards">
+<div class="card"><span class="tag">宿泊・観光</span><h3>外国語の返信を下書き</h3><ul><li>海外からのお問い合わせを、日本語で要約する</li><li>相手の言葉で、返信の下書きを用意する</li><li>口コミへのお礼の返信を下書きする</li></ul></div>
+<div class="card"><span class="tag">不動産</span><h3>紹介文と返信の下書き</h3><ul><li>間取りや設備の情報から、物件の紹介文を下書きする</li><li>届いたお問い合わせに合わせて、返信を下書きする</li></ul></div>
+<div class="card"><span class="tag">製造・卸</span><h3>受発注と社内の資料</h3><ul><li>届いたメールから、品番・数量・納期を抜き出して一覧にする</li><li>質問すると、社内の資料の中から当てはまる箇所を示す</li></ul></div>
+</div>
+<p class="note">ここにない業務のご相談もお受けします。</p>
+</div>
+</section>
+
+<section class="tint" id="made">
+<div class="wrap">
+<div class="sec-head">
+<span class="en">WHAT WE USE</span>
+<div><h2>自分たちでつくって、使っている仕組み</h2><p>TANOMATOのホームページ制作の仕事で、実際につくって使っているものです。</p></div>
+</div>
+<div class="made">
+<div class="made-row"><span class="num">01</span><h3>動画の編集を自動で</h3><p>撮った動画から、間や言いよどみを切り、字幕と効果音を入れるまでを自動で行います。お店のSNS用の動画の編集に使っています。</p></div>
+<div class="made-row"><span class="num">02</span><h3>スマホから、その場で書き換えられるホームページ</h3><p>お店の方がスマホから、メニューや「本日完売」の表示をその場で書き換えられます。ログインの手間はありません。</p></div>
+<div class="made-row"><span class="num">03</span><h3>お問い合わせから、返信の下書きをLINEへ</h3><p>届いたお問い合わせの内容から、AIが返信の下書きをつくり、担当者のLINEに届けます。送る前に、必ず人が確かめます。</p></div>
+</div>
+</div>
+</section>
+
+<section id="price">
+<div class="wrap">
+<div class="sec-head">
+<span class="en">HOW IT WORKS</span>
+<div><h2>進め方と料金</h2><p>いきなり大きな開発はしません。小さく試し、使えると分かったものだけを仕上げます。</p></div>
+</div>
+<div class="steps">
+<div class="step"><span class="en">STEP 01</span><h3>相談</h3><div class="price">無料<small>30分・オンライン</small></div><p>困りごとを伺い、AIでできるかどうかと、おおよその費用をお答えします。</p></div>
+<div class="step is-key"><span class="en">STEP 02</span><h3>試作</h3><div class="price">30万円〜<small>税込・2〜4週間</small></div><p>業務の一部で実際に試し、使えるかどうかを確かめます。会社の規模と内容に合わせてお見積もりします。</p></div>
+<div class="step"><span class="en">STEP 03</span><h3>仕上げ</h3><div class="price">お見積もり<small>試作の結果を見て</small></div><p>試作で使えると分かったものを、毎日お使いいただける形にします。</p></div>
+<div class="step"><span class="en">STEP 04</span><h3>保守</h3><div class="price">月3万円〜<small>税込</small></div><p>使い始めたあとの不具合への対応や、小さな直しをお受けします。</p></div>
+</div>
+<p class="fine">試作は、作業に対してお支払いいただく契約（準委任）です。完成や効果をお約束するものではありません。TANOMATOはインボイス（適格請求書）の登録をしていないため、金額はすべて消費税を含んだ総額で、消費税を上乗せしません。</p>
+</div>
+</section>
+
+<section class="tint" id="promise">
+<div class="wrap">
+<div class="sec-head">
+<span class="en">PROMISE</span>
+<div><h2>はじめにお伝えしておくこと</h2><p>AIは便利ですが、万能ではありません。できないことも、先にお話しします。</p></div>
+</div>
+<div class="promise">
+<div><h3>最後は人が確かめる形に</h3><p>AIの答えには、誤りが含まれることがあります。お客さまに届くものや大切な判断には、必ず人が確かめる手順を入れておつくりします。</p></div>
+<div><h3>効果はお約束できません</h3><p>どれだけ手間が減るかは、業務によって違います。試作で確かめたうえで、続けるかどうかをお決めいただけます。</p></div>
+<div><h3>個人情報を使わずに試します</h3><p>試作では、お客さまの名前や連絡先を消したデータなど、出してよいと決めていただいた範囲だけを使います。</p></div>
+<div><h3>秘密を守る約束を結びます</h3><p>お預かりした資料や伺ったお話は、契約で決めた目的のほかには使いません。</p></div>
+</div>
+</div>
+</section>
+
+<section class="cta" id="contact">
+<div class="wrap">
+<h2>まずは30分、お話を聞かせてください</h2>
+<p>ご都合のよい日時を2〜3つお知らせいただければ、こちらで合わせます。</p>
+<a class="btn btn-main" href="mailto:contact@tanomato.com?subject=%E3%83%9F%E3%83%9F%E3%83%85%E3%82%AF%E3%81%B8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" data-track="contact_click">メールで相談する<span class="arrow">→</span></a>
+<p class="stop" id="stop">ミミヅクからのご案内メールが不要な方は、受け取ったメールに「配信停止」とご返信いただくか、<a href="mailto:contact@tanomato.com?subject=%E9%85%8D%E4%BF%A1%E5%81%9C%E6%AD%A2">contact@tanomato.com</a> までお知らせください。受け取った日のうちに止め、以後お送りしません。</p>
+</div>
+</section>
+</main>
+<footer class="mz-footer">
+<div class="wrap">
+<span>ミミヅク — TANOMATOのAI受託開発　© 2026 TANOMATO</span>
+<nav aria-label="フッターナビゲーション"><a href="index.html">TANOMATOのトップ</a><a href="about.html">TANOMATOについて</a><a href="privacy.html">利用規約と個人情報</a><a href="tokushoho.html">特定商取引法に基づく表記</a></nav>
+</div>
+</footer>
+</body>
+</html>
