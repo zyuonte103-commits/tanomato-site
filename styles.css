@@ -622,3 +622,17 @@ footer{background:var(--ink);color:#fff;border-top:0}footer .brand-dot{color:var
 .sources li{font-size:.82rem;line-height:1.7}
 .sources a{font-weight:800}
 .sources__note{display:block;margin-top:2px;color:#555}
+
+/* LINE公式アカウントへの入口（2026-12-18） */
+.button[hidden]{display:none}
+.button.line{background:#06c755;color:var(--ink)}
+.closing-actions{gap:14px;margin-top:6px}
+.line-card{display:flex;align-items:center;gap:26px;border:2px solid var(--ink);border-radius:22px;padding:26px 24px;margin-bottom:28px;background:#e6f9ee;box-shadow:6px 6px 0 var(--ink)}
+.line-card[hidden]{display:none}
+.line-card h2{margin-top:0}
+.line-card__qr{flex-shrink:0;width:148px;height:148px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:6px}
+.line-float{position:fixed;right:16px;bottom:16px;z-index:90;display:inline-flex;align-items:center;padding:12px 20px;border:2px solid var(--ink);border-radius:999px;background:#06c755;color:var(--ink);font-weight:800;font-size:.9rem;text-decoration:none;box-shadow:3px 3px 0 var(--ink);transition:transform .18s,box-shadow .18s}
+.line-float:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+body:has(.analytics-choice:not([hidden])) .line-float,body:has(.site-menu[data-open="true"]) .line-float{display:none}
+@media(max-width:700px){.line-card{display:block}.line-card__qr{display:none}}
+@media print{.line-float,.line-card{display:none!important}}

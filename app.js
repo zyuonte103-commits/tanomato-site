@@ -156,6 +156,17 @@ const lineUrl = window.TANOMATO_CONFIG?.social?.line;
 if (lineUrl && /^https:\/\/(lin\.ee|line\.me)\//.test(lineUrl)) {
   document.querySelectorAll("[data-social-line]").forEach((a) => { a.href = lineUrl; a.hidden = false; });
   document.querySelectorAll("[data-social-line-text]").forEach((el) => { el.hidden = false; });
+  // 画面の右下に、いつでも押せるLINEのボタンを出す。
+  if (document.querySelector(".site-header") && !document.querySelector(".line-card")) {
+    const float = document.createElement("a");
+    float.className = "line-float";
+    float.href = lineUrl;
+    float.target = "_blank";
+    float.rel = "noopener noreferrer";
+    float.dataset.track = "line_click";
+    float.textContent = "LINEで相談";
+    document.body.append(float);
+  }
 }
 
 // Closing the menu after an in-page navigation prevents it obscuring content on mobile.
